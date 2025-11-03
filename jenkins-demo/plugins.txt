@@ -1,0 +1,6 @@
+workflow-aggregator:latest
+pipeline-stage-view:latest
+git:latest
+docker-workflow:latest
+credentials-binding:latest
+junit:latest

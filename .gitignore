@@ -1,0 +1,31 @@
+# Maven
+rule-engine/target/
+rule-engine/.mvn/
+rule-engine/mvnw
+rule-engine/mvnw.cmd
+
+# Python
+model-service/__pycache__/
+model-service/*.pyc
+model-service/.pytest_cache/
+model-service/venv/
+model-service/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
+logs/
+
+# Jenkins
+jenkins-demo/jenkins-data/
